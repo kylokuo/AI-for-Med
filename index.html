@@ -8,6 +8,7 @@
     :root{color-scheme:light;--ink:#10233f;--muted:#64748b;--line:#dbe5f0;--paper:#f5f8fc;--blue:#2563eb;--teal:#0f766e}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(circle at 12% -10%,#dbeafe 0,transparent 34%),radial-gradient(circle at 90% 0,#d6f2ee 0,transparent 30%),var(--paper);font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
     .shell{width:min(1080px,calc(100% - 40px));margin:0 auto}.hero{padding:88px 0 42px}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.brand{display:flex;align-items:center;gap:12px;font-weight:750;font-size:15px}.mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--blue),var(--teal));font-size:21px}.hero h1{max-width:720px;margin:18px 0 14px;font-size:clamp(36px,6vw,64px);line-height:1.05;letter-spacing:-.055em}.hero p{max-width:680px;color:#41536c;font-size:18px;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;min-height:300px;padding:28px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.9);box-shadow:0 18px 50px rgba(16,35,63,.08);transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 24px 58px rgba(16,35,63,.13)}.card h2{margin:18px 0 8px;font-size:25px;letter-spacing:-.03em}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.pill{display:inline-flex;align-self:flex-start;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;background:#dce9ff;color:var(--blue)}.pill.teal{background:#d6f2ee;color:var(--teal)}.features{margin:20px 0 0;padding:0 0 0 18px;color:#41536c;font-size:13px;line-height:1.9}.open{display:inline-flex;align-self:flex-start;margin-top:auto;padding:10px 15px;border-radius:999px;color:#fff;background:var(--ink);font-weight:750;font-size:13px;text-decoration:none}.open:hover{background:var(--blue)}.foot{padding:44px 0 60px;color:var(--muted);font-size:12px}.footline{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}@media(max-width:700px){.shell{width:min(100% - 24px,1080px)}.hero{padding-top:52px}.hero p{font-size:16px}.grid{grid-template-columns:1fr}.card{min-height:260px}}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pill[style]{background:#fff0d9!important;color:#b45309!important}@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -33,8 +34,15 @@
         <ul class="features"><li>交互式图表与成熟度地图</li><li>太美收入与 Wiz.AI 商业化证据</li><li>公司对照、证据分层和来源链接</li></ul>
         <a class="open" href="./clinical-ai-research-dashboard.html">进入临床研究调研 →</a>
       </article>
+      <article class="card">
+        <span class="pill" style="background:#fff0d9;color:#b45309">Company scan</span>
+        <h2>京东 × 阿里 × 讯飞</h2>
+        <p>三家 AI 医疗主要模式、医院合作、院内外定位和商业化证据。</p>
+        <ul class="features"><li>公司模块与代表性医院</li><li>上线、科研、采购证据分层</li><li>支持公司切换和证据筛选</li></ul>
+        <a class="open" href="./jd-alibaba-iflytek-ai-medical.html">进入公司调研 →</a>
+      </article>
     </section>
-    <footer class="foot"><div class="footline"><span>AI for Med · GitHub Pages</span><span>两个页面彼此独立，分别进入</span></div></footer>
+    <footer class="foot"><div class="footline"><span>AI for Med · GitHub Pages</span><span>多个页面彼此独立，分别进入</span></div></footer>
   </main>
 </body>
 </html>
