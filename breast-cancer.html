@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="乳腺癌医疗智能体专题：国内外竞品、医院采购、院内外流程、临床证据和业务机会。">
+  <meta name="theme-color" content="#10233f">
+  <title>乳腺癌专区 · 医疗智能体现状与业务机会 | AI for Med</title>
+  <link rel="icon" href="./favicon-tech-v2.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/breast-cancer.css">
+  <script src="./assets/breast-cancer-sources.js" defer></script>
+  <script src="./assets/breast-cancer-data.js" defer></script>
+  <script src="./assets/breast-cancer.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="topbar"><div class="shell top-inner">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">×</span><span>AI for Med<small>医疗 AI 研究与决策入口</small></span></a>
+    <nav aria-label="专区导航"><a href="#landscape">病程地图</a><a href="#companies">竞品</a><a href="#payment">采购与付款</a><a href="#workflow">切入路径</a><a href="#research">临床证据</a><a href="#sources">来源</a></nav>
+  </div></header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-main"><div class="eyebrow"><span class="ribbon" aria-hidden="true"></span>专病研究 / BREAST CANCER</div>
+        <h1 id="page-title">乳腺癌医疗智能体<br><span>落地到了哪一步？</span></h1>
+        <p class="hero-copy">从产品发布走到真实流程，再看采购与临床证据。以中国乳腺中心为重点，比较海外产品，找到值得验证的业务入口。</p>
+        <div class="hero-meta"><span>截至 2026.12.03</span><span>中国落地 × 全球对照</span><span>产品与业务机会</span></div>
+        <div class="actions"><a class="button primary" href="#companies">查看竞品与证据 <span aria-hidden="true">↓</span></a><a class="button" href="./breast-cancer-report.html">阅读完整报告 ↗</a></div>
+      </div>
+      <aside class="hero-note"><span class="mini-label">本次判断</span><h2>先解决患者管理，<br>再验证 AI 的增量。</h2><p>已有真实使用和机构采购，但独立软件收费、续约和跨院复制仍缺充分公开证据。</p><div class="note-rule"></div><span class="mini-label">现有医院资源的优先路径</span><strong>治疗期个案管理</strong><p>若无法落实连续接警，先从复诊前病程整理进入。</p><a href="#workflow">比较两条切入路径 →</a></aside>
+    </section>
+    <div class="stats" aria-label="本专题覆盖范围"><div><strong id="case-total">13</strong><span>收录案例 · 非市场总量</span></div><div><strong>2</strong><span>国内相关采购项目</span></div><div><strong id="source-total">31</strong><span>来源条目 · 可逐项查看</span></div><div><strong>2</strong><span>医院资源切入路径</span></div></div>
+    <section id="landscape" aria-labelledby="landscape-title">
+      <div class="section-head"><div><span class="section-num">01 / 病程地图</span><h2 id="landscape-title">同一病程，不同成熟度</h2></div><p>按任务比较。临床证据、实际使用与采购各自独立，不合成一个排名分数。</p></div>
+      <div id="stage-tabs" class="stage-tabs" role="group" aria-label="选择病程任务"></div>
+      <div id="stage-detail" class="stage-detail" aria-live="polite"></div>
+      <p class="footnote">医疗大模型、影像 AI、传统 CDSS 与智能体不等同。本页按已证实能力标注，避免将检测许可扩大为全病程自主诊疗。</p>
+    </section>
+    <section id="companies" aria-labelledby="companies-title">
+      <div class="section-head"><div><span class="section-num">02 / 竞品与替代方案</span><h2 id="companies-title">谁在做，证据是什么</h2></div><p>点击案例查看流程、买单方、已证实事实及不能推出的结论。</p></div>
+      <div class="filter-panel"><div class="filter-top"><label class="search"><span aria-hidden="true">⌕</span><input id="case-search" type="search" placeholder="搜索机构、产品或场景" aria-label="搜索竞品"></label><button id="reset-filters" class="text-button" type="button">重置筛选</button></div>
+        <div class="filter-groups"><label>地区<select id="region-filter"><option value="all">全部地区</option><option value="china">中国</option><option value="global">海外</option></select></label><label>任务<select id="stage-filter"><option value="all">全部任务</option><option value="screen">筛查与确诊</option><option value="records">资料与病程整理</option><option value="decision">辅助决策与循证</option><option value="care">治疗期个案管理</option><option value="navigation">康复与患者导航</option></select></label><label>证据线索<select id="evidence-filter"><option value="all">全部线索</option><option value="purchase">国内采购结果</option><option value="contract">明确合同披露</option><option value="live">实际使用线索</option><option value="study">临床研究</option><option value="regulatory">独立监管记录</option><option value="commercial">企业客户/商业服务</option><option value="release">发布/认证宣称</option></select></label><span id="result-count" role="status"></span></div>
+      </div>
+      <div id="case-grid" class="case-grid"></div><div id="empty-state" class="empty-state" hidden><h3>没有匹配的案例</h3><p>可以减少条件，或重置筛选查看全部案例。</p><button type="button" id="empty-reset" class="button">显示全部案例</button></div>
+    </section>
+    <section id="payment" aria-labelledby="payment-title">
+      <div class="section-head"><div><span class="section-num">03 / 商业证据</span><h2 id="payment-title">买了什么，比项目名称更重要</h2></div><p>采购结果证明机构需求；回款、验收、续约和 AI 收入仍需分别核查。</p></div>
+      <div class="payment-grid"><article class="payment-card"><div class="label-line"><span class="tag teal">院方采购结果</span><time>2026.07</time></div><h3>浙肿 · 个案管理系统功能提升</h3><p>中标单位：痛点透视（珠海市）科技有限责任公司。</p><dl><dt>能确认</dt><dd>医院已有相关系统的功能提升采购。</dd><dt>仍未知</dt><dd>金额、续约、AI 模块费用及增量效果；不能认定中标方开发了全部模块。</dd></dl><div data-refs="1,2" class="source-links"></div></article>
+      <article class="payment-card"><div class="label-line"><span class="tag teal">公开成交供应商</span><time>2026.03</time></div><h3>复旦肿瘤 · 全病程场景项目</h3><p>成交供应商：上海艾尔温生命科技有限公司。</p><dl><dt>能确认</dt><dd>同名同编号项目有明确采购与成交结果。</dd><dt>价格边界</dt><dd>早期预算 38.651142 万元涉及 SSL、数据库及对象存储，不能当作完整智能体售价。</dd></dl><div data-refs="3,4" class="source-links"></div></article></div>
+      <div class="payment-strip"><div><span class="mini-label">海外合同路径</span><h3>Lunit × SEHA · 五年合同</h3><p>医疗网络购买筛查能力。覆盖与处理量为计划值，合同金额未公开。</p><div data-refs="11" class="source-links"></div></div><div><span class="mini-label">海外企业支付路径</span><h3>Outcomes4Me · 患者免费</h3><p>生命科学企业购买内容、RWD、招募和 PRO 服务；中国可复制性待验证。</p><div data-refs="18,19,20" class="source-links"></div></div><aside><strong>暂无可信统一年费或市场规模</strong><p>不以患者总数乘假设客单价，不把全部项目支出或医疗服务费归为 Agent 收入。</p></aside></div>
+    </section>
+    <section id="workflow" aria-labelledby="workflow-title">
+      <div class="section-head"><div><span class="section-num">04 / 医院资源切入</span><h2 id="workflow-title">把价值落到医护的一天里</h2></div><p>以乳腺中心及患者随访资源为前提。选择路径，再点击节点看任务、责任与验收。</p></div>
+      <div class="segmented" role="group" aria-label="选择切入路径"><button type="button" data-flow="care" aria-pressed="true">优先验证 · 治疗期管理</button><button type="button" data-flow="records" aria-pressed="false">备选入口 · 复诊资料整理</button></div>
+      <div class="workflow-panel"><div class="workflow-head"><h3 id="flow-title"></h3><p id="flow-intro"></p></div><div id="flow-steps" class="flow-steps" role="group" aria-label="流程节点"></div><div id="flow-detail" class="flow-detail" aria-live="polite"></div><div class="workflow-risk"><span>什么会推翻这条路径</span><p id="flow-risk"></p></div><div id="flow-refs" class="source-links"></div></div>
+    </section>
+    <section id="research" aria-labelledby="research-title">
+      <div class="section-head"><div><span class="section-num">05 / 证据校准</span><h2 id="research-title">高分之后，还缺哪一步</h2></div><p>以下研究的任务、人群和指标不同，不用于产品准确率排名。</p></div><div id="study-grid" class="study-grid"></div>
+    </section>
+    <section class="decision-section" aria-labelledby="decision-title"><div><span class="section-num">06 / 决策条件</span><h2 id="decision-title">先证明增量，再扩大病程</h2><p>将现行随访、规则自动化与新增 LLM 放在可比材料和人群下比较。模型生成速度不是总节时。</p><a class="button primary" href="./breast-cancer-report.html#section-9">查看业务验证安排 ↗</a></div><div class="decision-list"><article><span>01</span><div><h3>患者能否持续参与</h3><p>看有效反馈与漏随访，而非注册、触达和聊天次数。</p></div></article><article><span>02</span><div><h3>医护总工作量是否下降</h3><p>把复核、误报、接警和额外运营工时一起计入。</p></div></article><article><span>03</span><div><h3>医院是否有长期预算</h3><p>区分科室认可、采购归口、真实使用和续约。</p></div></article></div></section>
+    <section id="sources" aria-labelledby="sources-title"><div class="section-head"><div><span class="section-num">07 / 来源与原报告</span><h2 id="sources-title">每条判断，都能回到来源</h2></div><p>核查日期 2026.12.03。厂商披露、医院使用、采购和研究保留各自证据边界。</p></div><div class="source-toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="source-search" type="search" placeholder="搜索来源名称、机构或期刊" aria-label="搜索来源"></label><a class="button" href="./乳腺癌医疗智能体现状与业务机会.md" download>下载 Markdown 报告 ↓</a></div><div id="source-list" class="source-list"></div></section>
+    <noscript><div class="empty-state"><h2>交互视图需要 JavaScript</h2><p>也可以直接阅读包含全部研究与来源的报告。</p><a href="./breast-cancer-report.html">打开完整报告 →</a></div></noscript>
+  </main>
+  <footer class="shell footer"><span>AI for Med · 乳腺癌专区 · 行业与产品研究</span><a href="./index.html">← 返回医疗 AI 研究与决策入口</a></footer>
+  <dialog id="case-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span class="mini-label">案例详情 / EVIDENCE BRIEF</span><button type="button" id="close-dialog" aria-label="关闭案例详情">关闭 ×</button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
